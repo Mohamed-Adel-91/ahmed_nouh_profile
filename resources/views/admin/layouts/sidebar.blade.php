@@ -8,7 +8,7 @@
                 font-size: medium;
                 color: #fff;
                 font-weight: bold;">
-            Mohamed Adel Dashboard
+            Ahmed Nouh Dashboard
             {{-- <img src="{{ asset('/assets/img/2.png') }}" alt="Admin Dashboard" /> --}}
         </a>
     </div>

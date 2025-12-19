@@ -1,10 +1,10 @@
 /*Bleak - Personal Portfolio Template*/
 /*Design refresh*/
 :root {
-    --bg-body: #111111;
-    --bg-card: #181818;
-    --accent-start: #ff8a00;
-    --accent-end: #ff004c;
+    --bg-body: #1a1a1e;
+    --bg-card: #242059;
+    --accent-start: #3796e4;
+    --accent-end: #ff0000;
     --text-main: #f5f5f5;
     --text-muted: #a0a0a0;
     --radius-card: 18px;
@@ -289,7 +289,7 @@ ul {
 }
 
 .hero-right::after {
-    content: '0101 { } < /> Laravel::artisan() { } 1010 <dev/> return true; \A 0101 { } < /> const code = []; \A 0101 0110 1010 <tag> 0101 { } < /> Laravel::artisan() { } 1010 <dev/> return true; \A 0101 { } < /> const code = []; \A 0101 0110 1010 <tag>0101 { } < /> Laravel::artisan() { } 1010 <dev/> return true; \A 0101 { } < /> const code = []; \A 0101 0110 1010 <tag>0101 { } < /> Laravel::artisan() { } 1010 <dev/> return true; \A 0101 { } < /> const code = []; \A 0101 0110 1010 <tag>0101 { } < /> Laravel::artisan() { } 1010 <dev/> return true; \A 0101 { } < /> const code = []; \A 0101 0110 1010 <tag>0101 { } < /> Laravel::artisan() { } 1010 <dev/> return true; \A 0101 { } < /> const code = []; \A 0101 0110 1010 <tag>0101 { } < /> Laravel::artisan() { } 1010 <dev/> return true; \A 0101 { } < /> const code = []; \A 0101 0110 1010 <tag>0101 { } < /> Laravel::artisan() { } 1010 <dev/> return true; \A 0101 { } < /> const code = []; \A 0101 0110 1010 <tag>';
+    content: 'Every Frame Tells a Story!';
     position: absolute;
     top: 50%;
     left: -50%;

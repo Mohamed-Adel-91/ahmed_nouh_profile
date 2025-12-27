@@ -10,16 +10,15 @@
                     <div class="col-md-6" style="margin-top: 20px;">
                         <div class="content{{ $loop->iteration === 2 ? ' no-mb' : '' }}">
                             <div class="image" style="height: 250px; overflow: hidden;">
-                                <img src="{{ asset($project->image_path) }}" alt="{{ $project->name }}">
+                                <a href="{{ $project->url ?: '#' }}" target="_blank"><img src="{{ asset($project->image_path) }}" alt="{{ $project->name }}"></a>
                             </div>
-                            <button class="btn-gradient" type="button" onclick="toggleImageHeight(this)">Show Full Image</button>
+                            <!--<button class="btn-gradient" type="button" onclick="toggleImageHeight(this)">Show Full Image</button>-->
                             <div class="blog-title">
                                 <h4><a href="{{ $project->url ?: '#' }}" target="_blank">{{ $project->name }}</a></h4>
                                 <p>{{ $project->description }}</p>
                                 <div class="date">
                                     {{ optional($project->lunched_at)->format('F d, Y') }} <i class="fas fa-circle"></i> <a
-                                        href="{{ $project->url ?: '#' }}" target="_blank"><span>Go To
-                                            Website</span></a>
+                                        href="{{ $project->url ?: '#' }}" target="_blank"><span>Go To Video Link</span></a>
                                 </div>
                             </div>
                         </div>

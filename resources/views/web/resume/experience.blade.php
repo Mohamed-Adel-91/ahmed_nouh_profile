@@ -3,8 +3,12 @@
         <div class="content-left">
             <div class="title-resume">
                 <h3>Experience</h3>
-                <h2>Over {{ date('Y') - 2012 }} years of professional experience - More than {{ date('Y') - 2022 }} years experience as
-                    a <span>Software Developer</span></h2>
+                <h2>
+                - <span>Creative Director</span> with over <span>{{ date('Y') - 2014 }} years</span>  of experience in media production and visual storytelling. 
+                <br/>- Specialized in leading creative teams and delivering high-impact video and digital content. 
+                <br/>- Worked on <span>280+ projects</span> for government entities and leading brands in Egypt and Saudi Arabia.
+                <br/>- Strong focus on storytelling, brand identity, and end-to-end production.   
+                </h2>
             </div>
         </div>
     </div>

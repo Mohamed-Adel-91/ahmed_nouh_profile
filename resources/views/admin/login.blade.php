@@ -10,11 +10,11 @@
                 <div class="row justify-content-md-center">
                     <div class="col-xl-4 col-lg-5 col-md-6 col-sm-12">
                         <div class="login-screen">
-                            <div class="login-box" style="background-color: black;  border-radius: 10px;">
+                            <div class="login-box" style="background-color: #fff;  border-radius: 10px;">
                                 <div class="login-box-header">
                                     <a href="#" class="login-logo"
                                         style="display: block; width: 100%; text-align: center; margin: 0;">
-                                        <img src="{{ asset('assets/img/2.png') }}" alt="Mohamed Adel Admin Dashboard" />
+                                        <img src="{{ asset('assets/img/2.png') }}" alt="Ahmed Nouh Admin Dashboard" />
                                     </a>
                                 </div>
                                 <h5>Welcome back,<br />Please Login to your Account.</h5>

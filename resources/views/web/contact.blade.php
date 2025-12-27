@@ -54,14 +54,14 @@
                                 </a>
                             </li>
                             <li>
+                                <a href="{{ optional($setting)->linkedin ?? '#' }}"><i class="fab fa-linkedin"></i></a>
+                            </li>
+                            <li>
                                 <a href="{{ optional($setting)->instagram ?? '#' }}"><i
                                         class="fab fa-instagram"></i></a>
                             </li>
                             <li>
-                                <a href="{{ optional($setting)->linkedin ?? '#' }}"><i class="fab fa-linkedin"></i></a>
-                            </li>
-                            <li>
-                                <a href="{{ optional($setting)->github ?? '#' }}"><i class="fab fa-github"></i></a>
+                                <a href="{{ optional($setting)->github ?? '#' }}"><i class="fab fa-vimeo-v"></i></a>
                             </li>
                             <li>
                                 <a href="{{ optional($setting)->youtube ?? '#' }}"><i class="fab fa-youtube"></i></a>

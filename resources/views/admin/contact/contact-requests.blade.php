@@ -38,7 +38,7 @@
                                                 <td>{{ $item->last_name }}</td>
                                                 <td>{{ $item->email }}</td>
                                                 <td>{{ $item->subject }}</td>
-                                                <td>{{ Str::limit($item->message, 50) }}</td>
+                                                <td>{{ Str::limit($item->message, 3000) }}</td>
                                                 <td>
                                                     @if ($item->reply_status == 1)
                                                         <span class="badge bg-success">Replied</span>

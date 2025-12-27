@@ -17,19 +17,16 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Ahmed Nouh | Creative Director" />
     <meta name="twitter:description" content="Branding, visual identity & creative direction by Ahmed Nouh. Designing brands that stand out." />
-    <meta name="twitter:image" content="{{ asset('images/favicon.png') }}" />
+    <meta name="twitter:image" content="{{ asset($intro->image_path) }}" />
     <meta name="author" content="Mohamed Nouh" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://ahmednouh.art/" />
-    <link rel="apple-touch-icon" sizes="120x120" href="{{ asset('images/favicon.png') }}" />
-    <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('images/favicon.png') }}" />
-    <link rel="icon" type="image/png" sizes="16x16" href="{{ asset('images/favicon.png') }}" />
-    <link rel="apple-touch-icon" sizes="180x180" href="{{ asset('images/favicon.png') }}" />
-    <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('images/favicon.png') }}" />
-    <link rel="icon" type="image/png" sizes="16x16" href="{{ asset('images/favicon.png') }}" />
-    <meta property="og:image" content="{{ asset('images/favicon.png') }}" />
-    <meta property="og:image" content="{{ asset('images/favicon.png') }}" />
-    <meta property="twitter:image" content="{{ asset('images/favicon.png') }}" />
+    <link rel="apple-touch-icon" sizes="120x120" href="{{ asset($intro->image_path) }}" />
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ asset($intro->image_path) }}" />
+    <link rel="icon" type="image/png" sizes="16x16" href="{{ asset($intro->image_path) }}" />
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ asset($intro->image_path) }}" />
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ asset($intro->image_path) }}" />
+    <link rel="icon" type="image/png" sizes="16x16" href="{{ asset($intro->image_path) }}" />
     <meta name="msapplication-TileColor" content="#000000" />
     <meta name="theme-color" content="#000000" />
 
